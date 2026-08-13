@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "recipe_ratio_input.json",
+  "title": "Recipe Ratio Calculator — Input",
+  "type": "object",
+  "required": [
+    "product",
+    "cacao_pct",
+    "batch_weight_g"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "product": {
+      "type": "string",
+      "enum": [
+        "dark",
+        "milk",
+        "white"
+      ]
+    },
+    "cacao_pct": {
+      "type": "number",
+      "minimum": 30,
+      "maximum": 100,
+      "description": "Target cacao percentage (cacao solids + cocoa butter / total)."
+    },
+    "batch_weight_g": {
+      "type": "number",
+      "minimum": 100,
+      "maximum": 10000,
+      "x-unit": "mass:gram"
+    },
+    "added_cocoa_butter_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 25,
+      "default": 5,
+      "description": "Extra cocoa butter (of total mass) for fluidity."
+    },
+    "lecithin_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.7,
+      "default": 0.3,
+      "description": "Lecithin % of total mass (0 disables)."
+    },
+    "milk_solids_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 30,
+      "default": 0,
+      "description": "Milk solids % of total mass (milk/white)."
+    }
+  }
+}

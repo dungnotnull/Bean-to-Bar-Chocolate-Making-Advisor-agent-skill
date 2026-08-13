@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "recipe_ratio_output.json",
+  "title": "Recipe Ratio Calculator — Output",
+  "type": "object",
+  "required": ["ok"],
+  "additionalProperties": true,
+  "properties": {
+    "ok": { "type": "boolean" },
+    "errors": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "result": {
+      "type": "object",
+      "required": ["components", "sensory_prediction", "allergen_note"],
+      "properties": {
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["component", "pct", "grams"],
+            "properties": {
+              "component": { "type": "string" },
+              "pct": { "type": "number" },
+              "grams": { "type": "number" }
+            }
+          }
+        },
+        "sensory_prediction": {
+          "type": "object",
+          "required": ["sweetness", "bitterness", "melt", "texture"],
+          "properties": {
+            "sweetness": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "bitterness": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "melt": { "type": "string", "enum": ["fast", "medium", "slow"] },
+            "texture": { "type": "string" }
+          }
+        },
+        "allergen_note": { "type": "string" }
+      }
+    }
+  }
+}

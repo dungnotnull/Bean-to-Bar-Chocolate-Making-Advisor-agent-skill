@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FCCI-style Chocolate Flavor Wheel (categories + sub-descriptors)",
+  "source": "Distilled from KB #15 (FCCI 2021). Intensity scale 0-5.",
+  "categories": [
+    { "category": "cocoa", "descriptors": ["cocoa", "chocolate", "cocoa butter", "brown"] },
+    { "category": "fruity", "descriptors": ["citrus", "berry", "stone fruit", "tropical", "dried fruit", "raisin"] },
+    { "category": "floral", "descriptors": ["jasmine", "rose", "violet", "orange blossom", "honeysuckle"] },
+    { "category": "herbal_vegetative", "descriptors": ["grass", "hay", "tea leaf", "herbal", "green"] },
+    { "category": "nutty", "descriptors": ["almond", "hazelnut", "walnut", "peanut", "roasted nut"] },
+    { "category": "caramel", "descriptors": ["caramel", "toffee", "molasses", "brown sugar", "butterscotch"] },
+    { "category": "spice", "descriptors": ["cinnamon", "clove", "nutmeg", "black pepper", "anise"] },
+    { "category": "roasted", "descriptors": ["roasted", "coffee", "tobacco", "smoky", "toast"] },
+    { "category": "sweet", "descriptors": ["sweet", "honey", "vanilla", "sugarcane"] },
+    { "category": "acidic", "descriptors": ["sour", "lactic", "citric", "acetic", "tart"] },
+    { "category": "other", "descriptors": ["earthy", "dairy", "nutmeg", "leather", "mineral"] }
+  ],
+  "intensity_scale": { "0": "absent", "1": "faint", "2": "light", "3": "moderate", "4": "pronounced", "5": "dominant" }
+}

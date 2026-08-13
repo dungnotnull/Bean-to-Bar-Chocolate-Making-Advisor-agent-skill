@@ -1,0 +1,65 @@
+{
+  "description": "Phase 5 eval prompts: 3 defect-troubleshoot + 2 flavor-development, plus intent-coverage prompts.",
+  "cases": [
+    {
+      "id": "defect-1-fat-bloom",
+      "prompt": "my dark chocolate has a dull grey surface and bends instead of snapping",
+      "expect_intent": "defect_troubleshoot",
+      "expect_template": "Diagnostic Memo"
+    },
+    {
+      "id": "defect-2-graininess",
+      "prompt": "my chocolate has a gritty sandy mouthfeel after conching",
+      "expect_intent": "defect_troubleshoot",
+      "expect_template": "Diagnostic Memo"
+    },
+    {
+      "id": "defect-3-sour",
+      "prompt": "my bar tastes sour and excessively acidic, what went wrong",
+      "expect_intent": "defect_troubleshoot",
+      "expect_template": "Diagnostic Memo"
+    },
+    {
+      "id": "flavor-1-madagascar",
+      "prompt": "describe the flavor profile of Madagascar cacao for a medium roast",
+      "expect_intent": "flavor_analysis",
+      "expect_template": "Flavor Profile Report"
+    },
+    {
+      "id": "flavor-2-ecuador",
+      "prompt": "what terroir notes should I expect from Ecuador Arriba Nacional beans",
+      "expect_intent": "flavor_analysis",
+      "expect_template": "Flavor Profile Report"
+    },
+    {
+      "id": "roast-design",
+      "prompt": "give me a roasting profile for 1kg of forastero beans, balanced flavor, convection oven",
+      "expect_intent": "roasting_design",
+      "expect_template": "Roasting Profile Card"
+    },
+    {
+      "id": "temper-milk",
+      "prompt": "how do I temper milk chocolate by seeding",
+      "expect_intent": "tempering_help",
+      "expect_template": "Tempering Protocol Memo"
+    },
+    {
+      "id": "recipe-70-dark",
+      "prompt": "recipe for a 70% dark chocolate 1kg batch",
+      "expect_intent": "recipe_design",
+      "expect_template": "Recipe Formulation Sheet"
+    },
+    {
+      "id": "ferment-plan",
+      "prompt": "give me a 6-day fermentation and drying plan for forastero",
+      "expect_intent": "fermentation_plan",
+      "expect_template": "Fermentation Plan"
+    },
+    {
+      "id": "end-to-end",
+      "prompt": "walk me through the whole bean-to-bar process",
+      "expect_intent": "process_end_to_end",
+      "expect_template": "Process Brief"
+    }
+  ]
+}

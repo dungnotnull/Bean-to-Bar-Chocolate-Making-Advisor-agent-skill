@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tempering_curve_output.json",
+  "title": "Tempering Curve Planner — Output",
+  "type": "object",
+  "required": ["ok"],
+  "additionalProperties": true,
+  "properties": {
+    "ok": { "type": "boolean" },
+    "errors": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "result": {
+      "type": "object",
+      "required": ["curve", "form_v_rationale", "bloom_risk", "checkpoints"],
+      "properties": {
+        "curve": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["step", "target_c", "purpose"],
+            "properties": {
+              "step": { "type": "string" },
+              "target_c": { "type": "number" },
+              "purpose": { "type": "string" }
+            }
+          }
+        },
+        "form_v_rationale": { "type": "string" },
+        "bloom_risk": { "type": "string", "enum": ["low", "medium", "high"] },
+        "checkpoints": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

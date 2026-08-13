@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "fermentation_checklist_output.json",
+  "title": "Fermentation Checklist Generator — Output",
+  "type": "object",
+  "required": ["ok"],
+  "additionalProperties": true,
+  "properties": {
+    "ok": { "type": "boolean" },
+    "errors": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "result": {
+      "type": "object",
+      "required": ["phases", "turning_schedule", "drying_plan", "safety_flags"],
+      "properties": {
+        "phases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["day", "phase", "targets", "checkpoint"],
+            "properties": {
+              "day": { "type": "string" },
+              "phase": { "type": "string" },
+              "targets": { "type": "string" },
+              "checkpoint": { "type": "string" }
+            }
+          }
+        },
+        "turning_schedule": { "type": "array", "items": { "type": "string" } },
+        "drying_plan": { "type": "string" },
+        "safety_flags": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

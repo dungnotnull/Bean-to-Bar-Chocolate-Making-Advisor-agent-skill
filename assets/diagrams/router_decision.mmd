@@ -1,0 +1,14 @@
+%% Router Decision Tree
+flowchart TD
+  S([Start]) --> C{Intent?}
+  C -->|bloom/grainy/sour/defect| DE[defect_diagnostic]
+  C -->|roast/maillard| RM[roasting_maillard]
+  C -->|temper/crystal| TP[tempering_polymorphism]
+  C -->|ferment/drying| FD[fermentation_drying]
+  C -->|conch/particle size| CP[conching_particlesize]
+  C -->|flavor/origin/terroir| FT[flavor_terroir]
+  C -->|recipe/ratio/cacao%| RF[recipe_formulation]
+  C -->|bean-to-bar/full| ALL[all seven in pipeline order]
+  DE -->|fan-out| RM
+  DE -->|fan-out| FD
+  DE -->|fan-out| TP

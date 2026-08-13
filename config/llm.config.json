@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "version": "1.0.0",
+  "description": "LLM parameters for the advisor runtime. The advisor itself is a deterministic skill; these govern the host model that executes the SKILL.md routing.",
+  "model": {
+    "primary": "claude-3-5-sonnet",
+    "fallback": "claude-3-haiku",
+    "max_tokens": 2048,
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "stop_sequences": []
+  },
+  "retry": {
+    "max_attempts": 3,
+    "backoff_base_ms": 800,
+    "backoff_max_ms": 6400,
+    "retryable_status": [429, 500, 502, 503, 504]
+  },
+  "fallback": {
+    "enabled": true,
+    "on_rate_limit": true,
+    "on_context_overflow": true,
+    "on_unknown_error": false,
+    "fallback_temperature": 0.0,
+    "fallback_max_tokens": 1024
+  },
+  "streaming": {
+    "enabled": false,
+    "include_usage": true
+  }
+}

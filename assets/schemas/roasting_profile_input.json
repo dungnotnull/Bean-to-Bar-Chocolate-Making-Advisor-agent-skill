@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "roasting_profile_input.json",
+  "title": "Roasting Profile Calculator — Input",
+  "type": "object",
+  "required": [
+    "bean_type",
+    "batch_weight_g",
+    "target_flavor",
+    "equipment"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "bean_type": {
+      "type": "string",
+      "enum": [
+        "forastero",
+        "trinitario",
+        "criollo",
+        "unknown"
+      ],
+      "description": "Cacao variety; drives profile school and duration."
+    },
+    "batch_weight_g": {
+      "type": "number",
+      "minimum": 50,
+      "maximum": 10000,
+      "description": "Green/dried bean batch weight in grams.",
+      "x-unit": "mass:gram"
+    },
+    "target_flavor": {
+      "type": "string",
+      "enum": [
+        "preserve_origin",
+        "develop_roast",
+        "balanced"
+      ],
+      "description": "preserve_origin = low&slow; develop_roast = high&fast; balanced = midpoint."
+    },
+    "equipment": {
+      "type": "string",
+      "enum": [
+        "convection_oven",
+        "drum_roaster",
+        "home_convection",
+        "fluid_bed"
+      ],
+      "description": "Equipment type; tunes ramp and airflow assumptions."
+    },
+    "bean_moisture_pct": {
+      "type": "number",
+      "minimum": 3,
+      "maximum": 12,
+      "default": 7,
+      "description": "Pre-roast bean moisture %. Higher moisture lengthens the ramp phase."
+    }
+  }
+}

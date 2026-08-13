@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "roasting_profile_output.json",
+  "title": "Roasting Profile Calculator — Output",
+  "type": "object",
+  "required": ["ok"],
+  "additionalProperties": true,
+  "properties": {
+    "ok": { "type": "boolean" },
+    "errors": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "result": {
+      "type": "object",
+      "required": ["school", "curve", "maillard_note", "risk_flags", "checkpoints"],
+      "properties": {
+        "school": { "type": "string", "enum": ["low_slow", "high_fast", "balanced"] },
+        "curve": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["step", "oven_c", "internal_target_c", "duration_min", "note"],
+            "properties": {
+              "step": { "type": "string" },
+              "oven_c": { "type": ["number", "null"] },
+              "internal_target_c": { "type": ["number", "null"] },
+              "duration_min": { "type": "number" },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "maillard_note": { "type": "string" },
+        "risk_flags": { "type": "array", "items": { "type": "string" } },
+        "checkpoints": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

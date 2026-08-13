@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated artifacts that should not be committed by tooling runs
+# (keep generated_checklists.md and skill_manifest.json as they are committed
+# for reproducibility, but allow local regeneration).
+.hypothesis/

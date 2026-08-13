@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["**"]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package + dev/test extras
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Validate skill structure
+        run: python scripts/validate_skill.py
+
+      - name: Validate config
+        run: python scripts/validate_config.py
+
+      - name: Verify knowledge base coverage
+        run: python scripts/seed_knowledge_base.py
+
+      - name: Run eval prompts
+        run: python scripts/run_test_prompts.py
+
+      - name: Run test suite
+        run: python -m pytest tests -q

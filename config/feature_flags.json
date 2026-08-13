@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "version": "1.0.0",
+  "description": "Feature flags toggling sub-advisors, tools, experimental features, and logging.",
+  "log_level": "info",
+  "sub_advisors": {
+    "fermentation_drying": true,
+    "roasting_maillard": true,
+    "conching_particlesize": true,
+    "tempering_polymorphism": true,
+    "flavor_terroir": true,
+    "recipe_formulation": true,
+    "defect_diagnostic": true
+  },
+  "tools": {
+    "roasting_profile_calculator": true,
+    "tempering_curve_planner": true,
+    "recipe_ratio_calculator": true,
+    "defect_diagnostic_engine": true,
+    "flavor_profile_mapper": true,
+    "fermentation_checklist_generator": true
+  },
+  "experimental": {
+    "origin_cacao_genetics_lookup": false,
+    "sensory_pairing_ml": false
+  },
+  "telemetry": {
+    "emit_structured_diagnostics": true,
+    "redact_user_text": true
+  }
+}

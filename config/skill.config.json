@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "version": "1.0.0",
+  "description": "Runtime defaults for the Bean-to-Bar Chocolate Advisor router and sub-advisors.",
+  "router": {
+    "default_confidence": "medium",
+    "allow_fan_out": true,
+    "max_sub_advisors_per_response": 4,
+    "prefer_assumption_over_question": true,
+    "safety_first_on_mold_or_spoilage": true
+  },
+  "output": {
+    "verbosity": "balanced",
+    "include_reasoning_trace": true,
+    "include_sources": true,
+    "include_guardrails": true,
+    "max_body_chars": 4000,
+    "language": "en"
+  },
+  "confidence_thresholds": {
+    "low_max_score": 0.34,
+    "medium_max_score": 0.67,
+    "high_min_score": 0.68
+  },
+  "context": {
+    "default_budget_tokens": 4000,
+    "per_module_estimate_tokens": 1500,
+    "max_budget_tokens": 12000
+  }
+}

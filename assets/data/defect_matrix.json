@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Defect -> root-cause matrix (mirrors tools/handlers/defect_diagnostic.py)",
+  "source": "Distilled from KB #17 (Nightingale 2010), KB #1 (Afoakwa 2010), KB #3 (Beckett 2008), KB #4 (Schwan & Wheals 2004).",
+  "matrix": [
+    { "symptom": "fat bloom (grey, dull, no sugar crystals)", "root_cause": "poor tempering / Form IV->VI migration", "stage": "tempering", "fix": "Re-temper to Form V; store 18-22C, <50% RH." },
+    { "symptom": "sugar bloom (rough surface, dissolves on tongue)", "root_cause": "moisture condensation", "stage": "storage", "fix": "Control humidity; wrap well." },
+    { "symptom": "grainy / sandy mouthfeel", "root_cause": "particle size D90 > 30 um (under-refined)", "stage": "conching", "fix": "Extend refining; check refiner gap." },
+    { "symptom": "poor snap / bends", "root_cause": "under-tempered or excess cocoa butter", "stage": "tempering", "fix": "Re-temper; reduce cocoa butter." },
+    { "symptom": "excessive acidity / sour", "root_cause": "under-fermentation / under-roast / under-conching", "stage": "fermentation", "fix": "Diagnose stage; extend deficient one." },
+    { "symptom": "astringency / chalky-bitter", "root_cause": "under-fermentation / over-roast / high cacao%", "stage": "fermentation", "fix": "Extend fermentation; reduce roast; lower cacao%." },
+    { "symptom": "burnt / ashy", "root_cause": "over-roast >145C internal", "stage": "roasting", "fix": "Lower temp/time; cool fast." },
+    { "symptom": "hammy / putrid", "root_cause": "over-fermentation / microbial spoilage", "stage": "fermentation", "fix": "Shorten ferment; check hygiene; discard if safety-risk." },
+    { "symptom": "flat / flavorless", "root_cause": "under-roast or over-conching", "stage": "roasting", "fix": "Increase development; shorten conching." },
+    { "symptom": "poor contraction / demolding fail", "root_cause": "under-tempered / insufficient cooling", "stage": "tempering", "fix": "Re-temper; cool molds 10-15C." },
+    { "symptom": "high viscosity / won't flow", "root_cause": "low cocoa butter / coarse particles / no lecithin", "stage": "recipe", "fix": "Add cocoa butter; refine; add lecithin <=0.5%." },
+    { "symptom": "mold / fuzzy growth", "root_cause": "beans/storage moisture too high", "stage": "storage", "fix": "Discard; recommend professional mycotoxin/aflatoxin testing.", "safety_critical": true }
+  ]
+}

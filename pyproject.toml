@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bean-to-bar-chocolate-advisor"
+version = "1.0.0"
+description = "Production-grade advisory skill for artisan bean-to-bar chocolate making, grounded in cacao science."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Bean-to-Bar Chocolate Making Advisor Project" }]
+keywords = ["chocolate", "bean-to-bar", "cacao", "food-science", "claude-skill"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+validate = ["jsonschema>=4.0"]
+dev = ["jsonschema>=4.0", "pytest>=7.0", "hypothesis>=6.0", "requests>=2.25"]
+server = ["fastapi>=0.100", "uvicorn>=0.20"]
+
+[project.scripts]
+bean-to-bar-validate = "scripts.validate_skill:main"
+bean-to-bar-config = "scripts.validate_config:main"
+bean-to-bar-seed = "scripts.seed_knowledge_base:main"
+bean-to-bar-route = "scripts.run_routing:main"
+bean-to-bar-tool = "scripts.run_tool:main"
+bean-to-bar-serve = "scripts.serve:main"
+bean-to-bar-checklists = "scripts.generate_checklists:main"
+bean-to-bar-manifest = "scripts.build_manifest:main"
+
+[tool.setuptools]
+packages = ["tools", "tools.handlers", "hooks", "config", "references", "scripts", "tests"]
+
+[tool.setuptools.package-data]
+config = ["*.json"]
+tools = ["registry.json", "README.md"]
+references = ["*.md", "*.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

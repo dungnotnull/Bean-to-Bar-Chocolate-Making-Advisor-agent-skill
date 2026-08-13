@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "flavor_profile_output.json",
+  "title": "Flavor Profile Mapper — Output",
+  "type": "object",
+  "required": ["ok"],
+  "additionalProperties": true,
+  "properties": {
+    "ok": { "type": "boolean" },
+    "errors": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "result": {
+      "type": "object",
+      "required": ["origin_matched", "scorecard", "origin_notes", "process_notes", "pairings"],
+      "properties": {
+        "origin_matched": { "type": ["string", "null"] },
+        "scorecard": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["category", "intensity", "notes"],
+            "properties": {
+              "category": { "type": "string" },
+              "intensity": { "type": "integer", "minimum": 0, "maximum": 5 },
+              "notes": { "type": "string" }
+            }
+          }
+        },
+        "origin_notes": { "type": "array", "items": { "type": "string" } },
+        "process_notes": { "type": "array", "items": { "type": "string" } },
+        "pairings": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

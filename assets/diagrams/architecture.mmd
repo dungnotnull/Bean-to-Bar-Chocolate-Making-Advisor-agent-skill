@@ -1,0 +1,16 @@
+%% Bean-to-Bar Chocolate Advisor — Architecture
+flowchart TD
+  U[User request] --> PD[pre_dispatch hook<br/>classify intent]
+  PD --> R{Router<br/>SKILL.md}
+  R -->|select| SA[Sub-advisors<br/>references/sub-advisors/]
+  SA --> T{Tools<br/>tools/handlers/}
+  T -->|computed value| SA
+  SA --> ENV[Draft response envelope]
+  CWM[context_window_manager hook<br/>budget refs] -.-> SA
+  ENV --> PR[post_response hook<br/>guardrails + citations]
+  PR --> OUT[Final structured output<br/>+ standard footer]
+  T -.->|failure| OE[on_error hook<br/>graceful fallback]
+  OE --> ENV
+  CFG[config/<br/>skill.llm.flags.env] -.-> R
+  CFG -.-> PD
+  CFG -.-> PR

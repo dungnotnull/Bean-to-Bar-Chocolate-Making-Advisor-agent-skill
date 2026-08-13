@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "response_envelope.json",
+  "title": "Standard Response Envelope",
+  "description": "Canonical envelope produced by the router for every response, validated by the post_response hook.",
+  "type": "object",
+  "required": ["intent", "sub_advisors", "template", "body", "footer"],
+  "additionalProperties": false,
+  "properties": {
+    "intent": { "type": "string" },
+    "sub_advisors": { "type": "array", "items": { "type": "string" } },
+    "template": { "type": "string" },
+    "body": { "type": "string", "minLength": 1 },
+    "footer": {
+      "type": "object",
+      "required": ["reasoning_trace", "confidence", "sources", "guardrails"],
+      "additionalProperties": false,
+      "properties": {
+        "reasoning_trace": { "type": "string" },
+        "confidence": { "type": "string", "enum": ["low", "medium", "high"] },
+        "sources": { "type": "array", "items": { "type": "string" } },
+        "guardrails": { "type": "string" }
+      }
+    }
+  }
+}

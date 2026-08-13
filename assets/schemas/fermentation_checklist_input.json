@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "fermentation_checklist_input.json",
+  "title": "Fermentation Checklist Generator — Input",
+  "type": "object",
+  "required": ["bean_type", "duration_days"],
+  "additionalProperties": false,
+  "properties": {
+    "bean_type": { "type": "string", "enum": ["forastero", "trinitario", "criollo"] },
+    "duration_days": { "type": "integer", "minimum": 2, "maximum": 9 },
+    "drying_method": { "type": "string", "enum": ["sun", "forced_air", "mixed"], "default": "sun" }
+  }
+}

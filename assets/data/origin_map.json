@@ -1,0 +1,231 @@
+{
+  "title": "Cacao origin -> statistical flavor tendency (terroir map)",
+  "source": "Distilled from RP#5, RP#24 (Luna 2002), RP#25 (FCCI). Tendencies, not guarantees.",
+  "origins": {
+    "madagascar": {
+      "variety_tendency": "trinitario",
+      "key_notes": [
+        "bright citrus",
+        "red berries",
+        "high acidity"
+      ],
+      "acidity": "high",
+      "roast_recommendation": "low_slow"
+    },
+    "ecuador": {
+      "variety_tendency": "criollo/nacional",
+      "key_notes": [
+        "jasmine",
+        "floral aroma",
+        "Arriba Nacional profile"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "low_slow"
+    },
+    "ghana": {
+      "variety_tendency": "forastero",
+      "key_notes": [
+        "classic cocoa",
+        "robust",
+        "low acidity",
+        "reliable bulk base"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "balanced"
+    },
+    "venezuela": {
+      "variety_tendency": "criollo/trinitario",
+      "key_notes": [
+        "nutty",
+        "caramel",
+        "complex Criollo/Trinitario"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "low_slow"
+    },
+    "vietnam": {
+      "variety_tendency": "trinitario",
+      "key_notes": [
+        "spicy",
+        "red fruit",
+        "robust"
+      ],
+      "acidity": "medium",
+      "roast_recommendation": "low_slow"
+    },
+    "peru": {
+      "variety_tendency": "mixed",
+      "key_notes": [
+        "balanced",
+        "floral-fruity",
+        "diverse regions"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "balanced"
+    },
+    "colombia": {
+      "variety_tendency": "fine-flavor",
+      "key_notes": [
+        "tropical fruit",
+        "caramel",
+        "fine-flavor"
+      ],
+      "acidity": "medium",
+      "roast_recommendation": "low_slow"
+    },
+    "tanzania": {
+      "variety_tendency": "trinitario",
+      "key_notes": [
+        "citrus",
+        "bright",
+        "berry"
+      ],
+      "acidity": "high",
+      "roast_recommendation": "low_slow"
+    },
+    "dominican_republic": {
+      "variety_tendency": "trinitario",
+      "key_notes": [
+        "balanced",
+        "nutty",
+        "dried fruit"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "low_slow"
+    },
+    "nicaragua": {
+      "variety_tendency": "trinitario",
+      "key_notes": [
+        "cocoa-forward",
+        "nutty",
+        "earthy-sweet"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "low_slow"
+    },
+    "honduras": {
+      "variety_tendency": "trinitario",
+      "key_notes": [
+        "warm caramel",
+        "dried fruit",
+        "balanced"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "low_slow"
+    },
+    "guatemala": {
+      "variety_tendency": "trinitario",
+      "key_notes": [
+        "floral",
+        "red fruit",
+        "bright acidity"
+      ],
+      "acidity": "medium",
+      "roast_recommendation": "low_slow"
+    },
+    "belize": {
+      "variety_tendency": "criollo/trinitario",
+      "key_notes": [
+        "classic cocoa",
+        "subtle fruit",
+        "Toledo district"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "low_slow"
+    },
+    "mexico": {
+      "variety_tendency": "criollo/forastero",
+      "key_notes": [
+        "heirloom criollo",
+        "spicy",
+        "earthy",
+        "historic origin"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "low_slow"
+    },
+    "brazil": {
+      "variety_tendency": "forastero",
+      "key_notes": [
+        "robust cocoa",
+        "nutty",
+        "low acidity",
+        "bulk/commodity base"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "balanced"
+    },
+    "bolivia": {
+      "variety_tendency": "trinitario/criollo",
+      "key_notes": [
+        "wild",
+        "floral-fruity",
+        "Beni palacios"
+      ],
+      "acidity": "medium",
+      "roast_recommendation": "low_slow"
+    },
+    "ivory_coast": {
+      "variety_tendency": "forastero",
+      "key_notes": [
+        "classic bulk cocoa",
+        "robust",
+        "low acidity",
+        "commodity"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "balanced"
+    },
+    "cameroon": {
+      "variety_tendency": "trinitario/forastero",
+      "key_notes": [
+        "robust",
+        "earthy-nutty",
+        "bulk base"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "low_slow"
+    },
+    "nigeria": {
+      "variety_tendency": "forastero",
+      "key_notes": [
+        "classic bulk cocoa",
+        "astringent-robust",
+        "commodity"
+      ],
+      "acidity": "low",
+      "roast_recommendation": "balanced"
+    },
+    "uganda": {
+      "variety_tendency": "trinitario/forastero",
+      "key_notes": [
+        "red fruit",
+        "robust",
+        "earthy-sweet"
+      ],
+      "acidity": "medium",
+      "roast_recommendation": "low_slow"
+    },
+    "papua_new_guinea": {
+      "variety_tendency": "trinitario",
+      "key_notes": [
+        "intense fruit",
+        "floral",
+        "wild-fermented",
+        "high acidity"
+      ],
+      "acidity": "high",
+      "roast_recommendation": "low_slow"
+    },
+    "sri_lanka": {
+      "variety_tendency": "trinitario/criollo",
+      "key_notes": [
+        "balanced",
+        "floral-fruity",
+        "island terroir"
+      ],
+      "acidity": "medium",
+      "roast_recommendation": "low_slow"
+    }
+  }
+}

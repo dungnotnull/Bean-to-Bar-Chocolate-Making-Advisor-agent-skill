@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tempering_curve_input.json",
+  "title": "Tempering Curve Planner — Input",
+  "type": "object",
+  "required": ["chocolate_type", "method"],
+  "additionalProperties": false,
+  "properties": {
+    "chocolate_type": {
+      "type": "string",
+      "enum": ["dark", "milk", "white"],
+      "description": "Chocolate type; sets the temperature curve targets."
+    },
+    "method": {
+      "type": "string",
+      "enum": ["seeding", "tabling", "mycryo"],
+      "description": "Tempering method."
+    },
+    "seed_pct": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 10,
+      "default": 3,
+      "description": "Seed percentage (seeding method only); ignored otherwise."
+    }
+  }
+}

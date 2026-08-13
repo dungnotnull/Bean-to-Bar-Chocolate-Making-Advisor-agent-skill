@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "tools": [
+    {
+      "id": "roasting_profile_calculator",
+      "summary": "Compute a time/temperature roasting curve from bean type, batch weight, target flavor and equipment.",
+      "input_schema": "assets/schemas/roasting_profile_input.json",
+      "output_schema": "assets/schemas/roasting_profile_output.json",
+      "owning_sub_advisor": "roasting_maillard",
+      "handler": "handlers.roasting_profile.run"
+    },
+    {
+      "id": "tempering_curve_planner",
+      "summary": "Compute the three-step Form V tempering curve (melt, nucleation, working) by chocolate type and method.",
+      "input_schema": "assets/schemas/tempering_curve_input.json",
+      "output_schema": "assets/schemas/tempering_curve_output.json",
+      "owning_sub_advisor": "tempering_polymorphism",
+      "handler": "handlers.tempering_curve.run"
+    },
+    {
+      "id": "recipe_ratio_calculator",
+      "summary": "Mass-balance a chocolate recipe from cacao percentage, product type and batch weight; predicts sensory.",
+      "input_schema": "assets/schemas/recipe_ratio_input.json",
+      "output_schema": "assets/schemas/recipe_ratio_output.json",
+      "owning_sub_advisor": "recipe_formulation",
+      "handler": "handlers.recipe_ratio.run"
+    },
+    {
+      "id": "defect_diagnostic_engine",
+      "summary": "Score root-cause hypotheses for observed defects and attribute to an upstream process stage.",
+      "input_schema": "assets/schemas/defect_diagnostic_input.json",
+      "output_schema": "assets/schemas/defect_diagnostic_output.json",
+      "owning_sub_advisor": "defect_diagnostic",
+      "handler": "handlers.defect_diagnostic.run"
+    },
+    {
+      "id": "flavor_profile_mapper",
+      "summary": "Map a cacao origin/variety to a flavor-wheel scorecard and pairing suggestions.",
+      "input_schema": "assets/schemas/flavor_profile_input.json",
+      "output_schema": "assets/schemas/flavor_profile_output.json",
+      "owning_sub_advisor": "flavor_terroir",
+      "handler": "handlers.flavor_profile.run"
+    },
+    {
+      "id": "fermentation_checklist_generator",
+      "summary": "Generate a per-day fermentation and drying checklist for a bean type and duration.",
+      "input_schema": "assets/schemas/fermentation_checklist_input.json",
+      "output_schema": "assets/schemas/fermentation_checklist_output.json",
+      "owning_sub_advisor": "fermentation_drying",
+      "handler": "handlers.fermentation_checklist.run"
+    }
+  ]
+}

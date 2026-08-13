@@ -1,0 +1,517 @@
+{
+  "title": "Cacao origin flavor profiles (handler source of truth)",
+  "source": "Distilled from RP#5, RP#24 (Luna 2002), RP#25 (FCCI). Statistical tendencies, not guarantees.",
+  "origins": {
+    "madagascar": {
+      "variety_tendency": "trinitario",
+      "scorecard": {
+        "fruity": 4,
+        "acidic": 4,
+        "cocoa": 3,
+        "floral": 2,
+        "nutty": 1,
+        "caramel": 1,
+        "spice": 1,
+        "roasted": 2
+      },
+      "notes": [
+        "bright citrus",
+        "red berries",
+        "high acidity"
+      ],
+      "pairings": [
+        "espresso",
+        "raspberry",
+        "aged rum"
+      ]
+    },
+    "ecuador": {
+      "variety_tendency": "criollo/nacional",
+      "scorecard": {
+        "floral": 4,
+        "fruity": 3,
+        "cocoa": 3,
+        "acidic": 2,
+        "nutty": 2,
+        "caramel": 2,
+        "spice": 1,
+        "roasted": 2
+      },
+      "notes": [
+        "jasmine",
+        "floral aroma",
+        "Arriba Nacional profile"
+      ],
+      "pairings": [
+        "green tea",
+        "jasmine tea",
+        "mild white wine"
+      ]
+    },
+    "ghana": {
+      "variety_tendency": "forastero",
+      "scorecard": {
+        "cocoa": 5,
+        "roasted": 4,
+        "nutty": 3,
+        "caramel": 2,
+        "fruity": 1,
+        "acidic": 1,
+        "floral": 1,
+        "spice": 1
+      },
+      "notes": [
+        "classic cocoa",
+        "robust",
+        "low acidity",
+        "reliable bulk base"
+      ],
+      "pairings": [
+        "dark roast coffee",
+        "porter",
+        "cherry"
+      ]
+    },
+    "venezuela": {
+      "variety_tendency": "criollo/trinitario",
+      "scorecard": {
+        "cocoa": 4,
+        "nutty": 4,
+        "caramel": 4,
+        "fruity": 2,
+        "acidic": 2,
+        "floral": 2,
+        "spice": 1,
+        "roasted": 3
+      },
+      "notes": [
+        "nutty",
+        "caramel",
+        "complex Criollo/Trinitario"
+      ],
+      "pairings": [
+        "bourbon",
+        "caramel dessert",
+        "walnuts"
+      ]
+    },
+    "vietnam": {
+      "variety_tendency": "trinitario",
+      "scorecard": {
+        "spice": 3,
+        "fruity": 3,
+        "cocoa": 4,
+        "acidic": 3,
+        "nutty": 2,
+        "roasted": 3,
+        "caramel": 2,
+        "floral": 1
+      },
+      "notes": [
+        "spicy",
+        "red fruit",
+        "robust"
+      ],
+      "pairings": [
+        "spiced chai",
+        "red wine",
+        "ginger"
+      ]
+    },
+    "peru": {
+      "variety_tendency": "mixed",
+      "scorecard": {
+        "fruity": 3,
+        "floral": 3,
+        "cocoa": 3,
+        "nutty": 3,
+        "acidic": 2,
+        "caramel": 2,
+        "spice": 2,
+        "roasted": 2
+      },
+      "notes": [
+        "balanced",
+        "floral-fruity",
+        "diverse regions"
+      ],
+      "pairings": [
+        "chamomile tea",
+        "banana",
+        "soft cheese"
+      ]
+    },
+    "colombia": {
+      "variety_tendency": "fine-flavor",
+      "scorecard": {
+        "fruity": 4,
+        "cocoa": 3,
+        "acidic": 3,
+        "caramel": 3,
+        "nutty": 2,
+        "floral": 2,
+        "roasted": 2,
+        "spice": 1
+      },
+      "notes": [
+        "tropical fruit",
+        "caramel",
+        "fine-flavor"
+      ],
+      "pairings": [
+        "tropical fruit",
+        "blonde ale",
+        "passionfruit"
+      ]
+    },
+    "tanzania": {
+      "variety_tendency": "trinitario",
+      "scorecard": {
+        "fruity": 4,
+        "acidic": 4,
+        "cocoa": 3,
+        "nutty": 2,
+        "caramel": 2,
+        "floral": 1,
+        "spice": 1,
+        "roasted": 2
+      },
+      "notes": [
+        "citrus",
+        "bright",
+        "berry"
+      ],
+      "pairings": [
+        "citrus zest",
+        "gin",
+        "cranberry"
+      ]
+    },
+    "dominican_republic": {
+      "variety_tendency": "trinitario",
+      "scorecard": {
+        "cocoa": 3,
+        "nutty": 3,
+        "caramel": 3,
+        "fruity": 3,
+        "acidic": 2,
+        "floral": 2,
+        "spice": 2,
+        "roasted": 2
+      },
+      "notes": [
+        "balanced",
+        "nutty",
+        "dried fruit"
+      ],
+      "pairings": [
+        "amontillado",
+        "dried apricot",
+        "almond"
+      ]
+    },
+    "nicaragua": {
+      "variety_tendency": "trinitario",
+      "scorecard": {
+        "cocoa": 4,
+        "nutty": 3,
+        "fruity": 3,
+        "caramel": 2,
+        "acidic": 2,
+        "floral": 2,
+        "spice": 2,
+        "roasted": 2
+      },
+      "notes": [
+        "cocoa-forward",
+        "nutty",
+        "earthy-sweet"
+      ],
+      "pairings": [
+        "brown ale",
+        "pecan",
+        "toffee"
+      ]
+    },
+    "honduras": {
+      "variety_tendency": "trinitario",
+      "scorecard": {
+        "fruity": 3,
+        "cocoa": 3,
+        "nutty": 2,
+        "caramel": 3,
+        "acidic": 2,
+        "floral": 2,
+        "spice": 1,
+        "roasted": 2
+      },
+      "notes": [
+        "warm caramel",
+        "dried fruit",
+        "balanced"
+      ],
+      "pairings": [
+        "sherry",
+        "fig",
+        "walnut"
+      ]
+    },
+    "guatemala": {
+      "variety_tendency": "trinitario",
+      "scorecard": {
+        "fruity": 3,
+        "floral": 3,
+        "cocoa": 3,
+        "nutty": 2,
+        "caramel": 2,
+        "acidic": 3,
+        "spice": 2,
+        "roasted": 2
+      },
+      "notes": [
+        "floral",
+        "red fruit",
+        "bright acidity"
+      ],
+      "pairings": [
+        "geisha coffee",
+        "berry",
+        "champagne"
+      ]
+    },
+    "belize": {
+      "variety_tendency": "criollo/trinitario",
+      "scorecard": {
+        "fruity": 3,
+        "floral": 2,
+        "cocoa": 4,
+        "nutty": 2,
+        "caramel": 2,
+        "acidic": 2,
+        "spice": 2,
+        "roasted": 2
+      },
+      "notes": [
+        "classic cocoa",
+        "subtle fruit",
+        "Toledo district"
+      ],
+      "pairings": [
+        "milk stout",
+        "banana",
+        "cinnamon"
+      ]
+    },
+    "mexico": {
+      "variety_tendency": "criollo/forastero",
+      "scorecard": {
+        "spice": 3,
+        "cocoa": 4,
+        "nutty": 3,
+        "fruity": 2,
+        "acidic": 2,
+        "caramel": 2,
+        "floral": 2,
+        "roasted": 2
+      },
+      "notes": [
+        "heirloom criollo",
+        "spicy",
+        "earthy",
+        "historic origin"
+      ],
+      "pairings": [
+        "mezcal",
+        "chili",
+        "cinnamon"
+      ]
+    },
+    "brazil": {
+      "variety_tendency": "forastero",
+      "scorecard": {
+        "cocoa": 4,
+        "nutty": 3,
+        "caramel": 3,
+        "acidic": 2,
+        "fruity": 2,
+        "roasted": 3,
+        "floral": 1,
+        "spice": 1
+      },
+      "notes": [
+        "robust cocoa",
+        "nutty",
+        "low acidity",
+        "bulk/commodity base"
+      ],
+      "pairings": [
+        "dark lager",
+        "hazelnut",
+        "coffee"
+      ]
+    },
+    "bolivia": {
+      "variety_tendency": "trinitario/criollo",
+      "scorecard": {
+        "floral": 3,
+        "fruity": 3,
+        "cocoa": 3,
+        "acidic": 3,
+        "nutty": 2,
+        "caramel": 2,
+        "spice": 1,
+        "roasted": 2
+      },
+      "notes": [
+        "wild",
+        "floral-fruity",
+        "Beni palacios"
+      ],
+      "pairings": [
+        "white tea",
+        "stone fruit",
+        "soft cheese"
+      ]
+    },
+    "ivory_coast": {
+      "variety_tendency": "forastero",
+      "scorecard": {
+        "cocoa": 5,
+        "roasted": 4,
+        "nutty": 2,
+        "caramel": 2,
+        "fruity": 1,
+        "acidic": 1,
+        "floral": 1,
+        "spice": 1
+      },
+      "notes": [
+        "classic bulk cocoa",
+        "robust",
+        "low acidity",
+        "commodity"
+      ],
+      "pairings": [
+        "dark roast coffee",
+        "stout",
+        "dark chocolate desserts"
+      ]
+    },
+    "cameroon": {
+      "variety_tendency": "trinitario/forastero",
+      "scorecard": {
+        "cocoa": 4,
+        "nutty": 3,
+        "roasted": 3,
+        "caramel": 2,
+        "fruity": 2,
+        "acidic": 2,
+        "floral": 1,
+        "spice": 1
+      },
+      "notes": [
+        "robust",
+        "earthy-nutty",
+        "bulk base"
+      ],
+      "pairings": [
+        "amber ale",
+        "peanut",
+        "toffee"
+      ]
+    },
+    "nigeria": {
+      "variety_tendency": "forastero",
+      "scorecard": {
+        "cocoa": 5,
+        "roasted": 4,
+        "nutty": 2,
+        "caramel": 2,
+        "fruity": 1,
+        "acidic": 1,
+        "floral": 1,
+        "spice": 1
+      },
+      "notes": [
+        "classic bulk cocoa",
+        "astringent-robust",
+        "commodity"
+      ],
+      "pairings": [
+        "porter",
+        "coffee",
+        "prune"
+      ]
+    },
+    "uganda": {
+      "variety_tendency": "trinitario/forastero",
+      "scorecard": {
+        "fruity": 3,
+        "cocoa": 4,
+        "acidic": 3,
+        "nutty": 2,
+        "caramel": 2,
+        "floral": 2,
+        "spice": 1,
+        "roasted": 3
+      },
+      "notes": [
+        "red fruit",
+        "robust",
+        "earthy-sweet"
+      ],
+      "pairings": [
+        "red wine",
+        "cherry",
+        "black tea"
+      ]
+    },
+    "papua_new_guinea": {
+      "variety_tendency": "trinitario",
+      "scorecard": {
+        "fruity": 4,
+        "acidic": 4,
+        "floral": 3,
+        "cocoa": 3,
+        "spice": 2,
+        "nutty": 1,
+        "caramel": 1,
+        "roasted": 2
+      },
+      "notes": [
+        "intense fruit",
+        "floral",
+        "wild-fermented",
+        "high acidity"
+      ],
+      "pairings": [
+        "tropical fruit",
+        "gewurztraminer",
+        "rum"
+      ]
+    },
+    "sri_lanka": {
+      "variety_tendency": "trinitario/criollo",
+      "scorecard": {
+        "floral": 3,
+        "fruity": 3,
+        "cocoa": 3,
+        "acidic": 3,
+        "nutty": 2,
+        "caramel": 2,
+        "spice": 2,
+        "roasted": 2
+      },
+      "notes": [
+        "balanced",
+        "floral-fruity",
+        "island terroir"
+      ],
+      "pairings": [
+        "ceylon tea",
+        "mango",
+        "light rum"
+      ]
+    }
+  }
+}

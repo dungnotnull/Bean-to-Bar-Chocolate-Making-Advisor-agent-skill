@@ -1,0 +1,176 @@
+{
+  "version": "1.0.0",
+  "source": "SKILL.md + tools/registry.json + config/feature_flags.json",
+  "sub_advisors": {
+    "fermentation_drying": {
+      "reference": "references/sub-advisors/fermentation_drying.md",
+      "methodology": "Cacao fermentation biochemistry (microbial succession, flavor-precursor development)",
+      "tools": [
+        "fermentation_checklist_generator"
+      ],
+      "enabled": true
+    },
+    "roasting_maillard": {
+      "reference": "references/sub-advisors/roasting_maillard.md",
+      "methodology": "Maillard/roasting-reaction chemistry applied to cacao",
+      "tools": [
+        "roasting_profile_calculator"
+      ],
+      "enabled": true
+    },
+    "conching_particlesize": {
+      "reference": "references/sub-advisors/conching_particlesize.md",
+      "methodology": "Particle-size reduction / conching science",
+      "tools": [
+        "roasting_profile_calculator` (downstream)",
+        "recipe_ratio_calculator"
+      ],
+      "enabled": true
+    },
+    "tempering_polymorphism": {
+      "reference": "references/sub-advisors/tempering_polymorphism.md",
+      "methodology": "Cocoa-butter polymorphism theory (Form V crystal tempering)",
+      "tools": [
+        "tempering_curve_planner"
+      ],
+      "enabled": true
+    },
+    "flavor_terroir": {
+      "reference": "references/sub-advisors/flavor_terroir.md",
+      "methodology": "Sensory evaluation methodology applied to chocolate (flavor wheel)",
+      "tools": [
+        "flavor_profile_mapper"
+      ],
+      "enabled": true
+    },
+    "recipe_formulation": {
+      "reference": "references/sub-advisors/recipe_formulation.md",
+      "methodology": "Recipe ratio / sensory effects framework",
+      "tools": [
+        "recipe_ratio_calculator"
+      ],
+      "enabled": true
+    },
+    "defect_diagnostic": {
+      "reference": "references/sub-advisors/defect_diagnostic.md",
+      "methodology": "Root-cause diagnostic reasoning (defect → cause → fix)",
+      "tools": [
+        "defect_diagnostic_engine"
+      ],
+      "enabled": true
+    }
+  },
+  "tools": {
+    "roasting_profile_calculator": {
+      "input_schema": "assets/schemas/roasting_profile_input.json",
+      "output_schema": "assets/schemas/roasting_profile_output.json",
+      "owning_sub_advisor": "roasting_maillard",
+      "enabled": true
+    },
+    "tempering_curve_planner": {
+      "input_schema": "assets/schemas/tempering_curve_input.json",
+      "output_schema": "assets/schemas/tempering_curve_output.json",
+      "owning_sub_advisor": "tempering_polymorphism",
+      "enabled": true
+    },
+    "recipe_ratio_calculator": {
+      "input_schema": "assets/schemas/recipe_ratio_input.json",
+      "output_schema": "assets/schemas/recipe_ratio_output.json",
+      "owning_sub_advisor": "recipe_formulation",
+      "enabled": true
+    },
+    "defect_diagnostic_engine": {
+      "input_schema": "assets/schemas/defect_diagnostic_input.json",
+      "output_schema": "assets/schemas/defect_diagnostic_output.json",
+      "owning_sub_advisor": "defect_diagnostic",
+      "enabled": true
+    },
+    "flavor_profile_mapper": {
+      "input_schema": "assets/schemas/flavor_profile_input.json",
+      "output_schema": "assets/schemas/flavor_profile_output.json",
+      "owning_sub_advisor": "flavor_terroir",
+      "enabled": true
+    },
+    "fermentation_checklist_generator": {
+      "input_schema": "assets/schemas/fermentation_checklist_input.json",
+      "output_schema": "assets/schemas/fermentation_checklist_output.json",
+      "owning_sub_advisor": "fermentation_drying",
+      "enabled": true
+    }
+  },
+  "intents": {
+    "process_end_to_end": {
+      "template": "Process Brief",
+      "tool": null,
+      "sub_advisors": [
+        "fermentation_drying",
+        "roasting_maillard",
+        "conching_particlesize",
+        "tempering_polymorphism",
+        "flavor_terroir",
+        "recipe_formulation",
+        "defect_diagnostic"
+      ]
+    },
+    "explain_process": {
+      "template": "Process Brief",
+      "tool": null,
+      "sub_advisors": [
+        "fermentation_drying",
+        "roasting_maillard",
+        "conching_particlesize",
+        "tempering_polymorphism"
+      ]
+    },
+    "roasting_design": {
+      "template": "Roasting Profile Card",
+      "tool": "roasting_profile_calculator",
+      "sub_advisors": [
+        "roasting_maillard"
+      ]
+    },
+    "tempering_help": {
+      "template": "Tempering Protocol Memo",
+      "tool": "tempering_curve_planner",
+      "sub_advisors": [
+        "tempering_polymorphism"
+      ]
+    },
+    "defect_troubleshoot": {
+      "template": "Diagnostic Memo",
+      "tool": "defect_diagnostic_engine",
+      "sub_advisors": [
+        "defect_diagnostic"
+      ]
+    },
+    "flavor_analysis": {
+      "template": "Flavor Profile Report",
+      "tool": "flavor_profile_mapper",
+      "sub_advisors": [
+        "flavor_terroir"
+      ]
+    },
+    "recipe_design": {
+      "template": "Recipe Formulation Sheet",
+      "tool": "recipe_ratio_calculator",
+      "sub_advisors": [
+        "recipe_formulation"
+      ]
+    },
+    "fermentation_plan": {
+      "template": "Fermentation Plan",
+      "tool": "fermentation_checklist_generator",
+      "sub_advisors": [
+        "fermentation_drying"
+      ]
+    },
+    "conching_plan": {
+      "template": "Conching Plan",
+      "tool": null,
+      "sub_advisors": [
+        "conching_particlesize"
+      ]
+    }
+  },
+  "default_intent": "explain_process"
+}

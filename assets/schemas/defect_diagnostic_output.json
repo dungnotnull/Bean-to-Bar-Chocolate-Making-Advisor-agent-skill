@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "defect_diagnostic_output.json",
+  "title": "Defect Diagnostic Engine — Output",
+  "type": "object",
+  "required": ["ok"],
+  "additionalProperties": true,
+  "properties": {
+    "ok": { "type": "boolean" },
+    "errors": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "result": {
+      "type": "object",
+      "required": ["hypotheses", "safety_flag"],
+      "properties": {
+        "hypotheses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["rank", "hypothesis", "score", "owning_stage", "evidence", "actions"],
+            "properties": {
+              "rank": { "type": "integer" },
+              "hypothesis": { "type": "string" },
+              "score": { "type": "number", "minimum": 0, "maximum": 1 },
+              "owning_stage": { "type": "string", "enum": ["fermentation", "roasting", "conching", "tempering", "recipe", "storage"] },
+              "evidence": { "type": "array", "items": { "type": "string" } },
+              "actions": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        },
+        "safety_flag": { "type": "boolean" },
+        "safety_message": { "type": "string" },
+        "prevention_checklist": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}
